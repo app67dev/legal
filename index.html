@@ -23,7 +23,7 @@
 <nav><a href="#de">Deutsch</a><a href="#en">English</a></nav>
 <section id="de" lang="de"><h1>Datenschutzerklärung</h1>
 <p><strong>App:</strong> Wissenschaftsrechner\
-<strong>Stand:</strong> 21. Oktober 2026</p>
+<strong>Stand:</strong> 4. Dezember 2026</p>
 <hr />
 <h2>1. Verantwortlicher</h2>
 <p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
@@ -97,6 +97,7 @@ E-Mail: app.67.app@gmail.com</p>
 <li>Eingegebene API-Schlüssel für KI-Anbieter (<strong>verschlüsselt</strong> mit Android Keystore über <code>androidx.security.crypto</code>, AES-256)</li>
 <li>Pro-Stand: welche Käufe Google Play zuletzt gemeldet hat (Einmalkauf, Abo, Prüfungs-Pass mit Kaufzeitpunkt) — damit die Freischaltung auch ohne Netz gilt. Diese Angaben sind von der Android-Datensicherung ausgenommen; nach einer Neuinstallation fragt die App Google Play erneut.</li>
 </ul>
+<p><strong>Sicherung:</strong> Ist die Datensicherung von Android auf Ihrem Gerät eingeschaltet, sichert Android Ihre Einstellungen und die von Ihnen angelegten Inhalte (z. B. Verlauf, Notizen, Designs) – ohne API-Schlüssel und ohne Pro-Stand – in Ihrem Google-Konto und spielt sie nach einer Neuinstallation zurück. Das ist eine Funktion des Betriebssystems; der Entwickler erhält darauf keinen Zugriff. Mit „Daten sichern“ können Sie außerdem selbst eine Sicherungsdatei an einem Ort Ihrer Wahl speichern. API-Schlüssel gelangen nur auf Ihren Wunsch und mit Ihrem Passwort verschlüsselt in diese Datei.</p>
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Nutzungsvertrags).</p>
 <hr />
 <h2>5. Datenübermittlung an Dritte</h2>
@@ -117,7 +118,7 @@ E-Mail: app.67.app@gmail.com</p>
 <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an aktueller Funktionalität)</li>
 </ul>
 <h3>5.3 KI-Formelerkennung (optional)</h3>
-<p>Die KI-Erkennung ist <strong>standardmäßig deaktiviert</strong>. Sie wird nur aktiv, wenn Sie selbst einen API-Schlüssel eines unterstützten Anbieters in den Einstellungen hinterlegen. Sie wählen den Anbieter selbst aus sechs Optionen.</p>
+<p>Die KI-Erkennung ist <strong>standardmäßig deaktiviert</strong>. Sie wird nur aktiv, wenn Sie selbst einen API-Schlüssel eines unterstützten Anbieters in den Einstellungen hinterlegen. Sie wählen den Anbieter selbst aus neun Optionen.</p>
 <table>
 <thead>
 <tr>
@@ -157,11 +158,29 @@ E-Mail: app.67.app@gmail.com</p>
 <td>China (internationaler Endpunkt Singapur)</td>
 <td>https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy</td>
 </tr>
+<tr>
+<td>Groq</td>
+<td>USA</td>
+<td>https://groq.com/privacy-policy</td>
+</tr>
+<tr>
+<td>OpenRouter</td>
+<td>USA</td>
+<td>https://openrouter.ai/privacy</td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>USA</td>
+<td>https://www.nvidia.com/en-us/about-nvidia/privacy-policy</td>
+</tr>
 </tbody>
 </table>
+<p><strong>Anderer Anbieter (OpenAI-kompatibel):</strong> Wählen Sie diesen Eintrag, gehen Ihre Anfragen an die Adresse, die Sie selbst eintragen (nur verschlüsselt über https). Es gilt die Datenschutzerklärung dieses Empfängers; die App kennt ihn nicht und prüft ihn nicht.</p>
+<p><strong>Ausweichen bei Limit:</strong> Haben Sie für mehrere Anbieter einen eigenen Schlüssel eingetragen und zugestimmt, geht eine Anfrage an den nächsten dieser Anbieter, wenn der gewählte ein Limit meldet, überlastet ist oder nicht rechtzeitig antwortet. Die Antwort nennt dann, wer geantwortet hat. Sie können das im KI-Fenster abschalten.</p>
+<p><strong>Hinweis zu OpenRouter und NVIDIA:</strong> OpenRouter leitet Ihre Anfrage an den Betreiber des gewählten Modells weiter; zusätzlich gilt dessen Datenschutzerklärung, und bei kostenlosen Modellen kann er Eingaben zum Training nutzen (abschaltbar in Ihrem OpenRouter-Konto). An NVIDIA wird nur Text übermittelt; im kostenlosen Test-Zugang darf NVIDIA Eingaben zur Verbesserung seiner Modelle nutzen.</p>
 <p><strong>Hinweis zu DeepSeek:</strong> DeepSeek unterstützt keine Bilderkennung — an DeepSeek wird ausschließlich Text übermittelt, niemals ein Bild. Bei allen anderen Anbietern wird das Bild übermittelt.</p>
 <ul>
-<li><strong>Übermittelte Daten:</strong> Bei der Formelerkennung das von Ihnen aufgenommene oder ausgewählte Bild (z. B. Foto einer handgeschriebenen Formel) zusammen mit einem festen, screen-spezifischen Text-Prompt. Bei den Text-Funktionen der Text, den Sie selbst abschicken: der Ausdruck im Rechner-Display („Eingabe erklären“), Ihre Frage an ein Handbuch zusammen mit dem Text dieses Handbuchs, Ihre Beschreibung zum Füllen einer Tabelle oder der erkannte Text eines Scans. Beim Öffnen der KI-Einstellungen fragt die App mit Ihrem Schlüssel die Modell-Liste des Anbieters ab; dabei werden keine Inhalte übermittelt.</li>
+<li><strong>Übermittelte Daten:</strong> Bei der Formelerkennung das von Ihnen aufgenommene oder ausgewählte Bild (z. B. Foto einer handgeschriebenen Formel, einer Tabelle oder eines Dokuments; beim Ausfüllen vom Foto nur der von Ihnen gewählte Ausschnitt) zusammen mit einem festen, screen-spezifischen Text-Prompt. Bei den Text-Funktionen der Text, den Sie selbst abschicken: der Ausdruck im Rechner-Display („Eingabe erklären“), Ihre Frage an ein Handbuch zusammen mit dem Text dieses Handbuchs, Ihre Beschreibung zum Füllen einer Tabelle oder der erkannte Text eines Scans. Beim Öffnen der KI-Einstellungen fragt die App mit Ihrem Schlüssel die Modell-Liste des Anbieters ab; dabei werden keine Inhalte übermittelt.</li>
 <li><strong>Zweck:</strong> Erkennung mathematischer Formeln aus Bildern und Texten, Erklärung von Ausdrücken, Antworten auf Fragen zu den Handbüchern, Füllen von Tabellen</li>
 <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch aktive Konfiguration eines API-Schlüssels und bewusste Nutzung)</li>
 <li><strong>Hinweis:</strong> Die Anbieter können laut eigenen Bedingungen Inhalte zur Modellverbesserung verwenden, sofern Sie dem in Ihrem jeweiligen Anbieter-Konto nicht widersprochen haben. Prüfen Sie Ihre Einstellungen beim Anbieter.</li>
@@ -212,7 +231,7 @@ E-Mail: app.67.app@gmail.com</p>
 <h2>7. Übermittlung in Drittländer</h2>
 <p>Einige der oben genannten Anbieter haben ihren Sitz außerhalb der EU:</p>
 <ul>
-<li><strong>USA</strong> (Anthropic, OpenAI, Google): Die Übermittlung erfolgt auf Grundlage des <strong>EU-US Data Privacy Frameworks</strong>, soweit der Empfänger zertifiziert ist, oder der <strong>EU-Standardvertragsklauseln</strong> (Art. 46 Abs. 2 lit. c DSGVO).</li>
+<li><strong>USA</strong> (Anthropic, OpenAI, Google, Groq, OpenRouter, NVIDIA): Die Übermittlung erfolgt auf Grundlage des <strong>EU-US Data Privacy Frameworks</strong>, soweit der Empfänger zertifiziert ist, oder der <strong>EU-Standardvertragsklauseln</strong> (Art. 46 Abs. 2 lit. c DSGVO).</li>
 <li><strong>China</strong> (DeepSeek, Qwen / Alibaba Cloud): Für China besteht <strong>kein Angemessenheitsbeschluss</strong> der EU-Kommission. Eine Übermittlung findet nur statt, wenn Sie diesen Anbieter aktiv auswählen und einen API-Schlüssel hinterlegen; sie stützt sich auf Ihre <strong>ausdrückliche Einwilligung</strong> (Art. 49 Abs. 1 lit. a DSGVO) sowie, soweit vom Anbieter angeboten, auf die EU-Standardvertragsklauseln. Ein dem EU-Niveau entsprechender Datenschutz kann dabei nicht garantiert werden.</li>
 </ul>
 <p><strong>Mistral AI</strong> (Frankreich) verarbeitet innerhalb der EU; insoweit liegt keine Drittlandübermittlung vor.</p>
@@ -255,7 +274,7 @@ E-Mail: app.67.app@gmail.com</p>
 <h2>12. Änderungen dieser Erklärung</h2>
 <p>Diese Datenschutzerklärung wird bei Bedarf angepasst, insbesondere wenn neue Funktionen hinzukommen oder sich Drittanbieter-Bedingungen ändern. Die jeweils aktuelle Fassung ist in der App unter „⋮ → INFO &amp; SUPPORT → Datenschutzerklärung“ abrufbar.</p></section><section id="en" lang="en"><h1>Privacy Policy</h1>
 <p><strong>App:</strong> Scientific Calculator\
-<strong>As of:</strong> 21 October 2026</p>
+<strong>As of:</strong> 4 December 2026</p>
 <hr />
 <h2>1. Controller</h2>
 <p>The controller responsible for data processing within the meaning of the General Data Protection Regulation (GDPR) is:</p>
@@ -329,6 +348,7 @@ E-mail: app.67.app@gmail.com</p>
 <li>Entered API keys for AI providers (<strong>encrypted</strong> using Android Keystore via <code>androidx.security.crypto</code>, AES-256)</li>
 <li>Pro status: which purchases Google Play last reported (one-time purchase, subscription, exam pass with its purchase time) — so that the unlock also works without a network. This information is excluded from Android backup; after a reinstall the app asks Google Play again.</li>
 </ul>
+<p><strong>Backup:</strong> If Android backup is switched on for your device, Android backs up your settings and the content you created (e.g. history, notes, designs) – without API keys and without the Pro status – to your Google account and restores them after a reinstall. This is a function of the operating system; the developer has no access to it. With “Back up data” you can also save a backup file yourself to a location of your choice. API keys are only included in that file at your request and encrypted with your password.</p>
 <p><strong>Legal basis:</strong> Art. 6 (1) lit. b GDPR (performance of the usage contract).</p>
 <hr />
 <h2>5. Data transmission to third parties</h2>
@@ -349,7 +369,7 @@ E-mail: app.67.app@gmail.com</p>
 <li><strong>Legal basis:</strong> Art. 6 (1) lit. f GDPR (legitimate interest in current functionality)</li>
 </ul>
 <h3>5.3 AI formula recognition (optional)</h3>
-<p>AI recognition is <strong>disabled by default</strong>. It is only activated if you yourself enter an API key from a supported provider in the settings. You choose the provider yourself from six options.</p>
+<p>AI recognition is <strong>disabled by default</strong>. It is only activated if you yourself enter an API key from a supported provider in the settings. You choose the provider yourself from nine options.</p>
 <table>
 <thead>
 <tr>
@@ -389,11 +409,29 @@ E-mail: app.67.app@gmail.com</p>
 <td>China (international endpoint Singapore)</td>
 <td>https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy</td>
 </tr>
+<tr>
+<td>Groq</td>
+<td>USA</td>
+<td>https://groq.com/privacy-policy</td>
+</tr>
+<tr>
+<td>OpenRouter</td>
+<td>USA</td>
+<td>https://openrouter.ai/privacy</td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>USA</td>
+<td>https://www.nvidia.com/en-us/about-nvidia/privacy-policy</td>
+</tr>
 </tbody>
 </table>
+<p><strong>Other provider (OpenAI-compatible):</strong> If you choose this entry, your requests go to the address you enter yourself (encrypted only, via https). The privacy policy of that recipient applies; the app does not know or check it.</p>
+<p><strong>Fallback on limit:</strong> If you have entered your own key for several providers and agreed to them, a request goes to the next of these providers when the chosen one reports a limit, is overloaded or does not answer in time. The answer then names who replied. You can switch this off in the AI window.</p>
+<p><strong>Note on OpenRouter and NVIDIA:</strong> OpenRouter forwards your request to the operator of the model you chose; that operator's privacy policy applies in addition, and for free models it may use your inputs for training (can be switched off in your OpenRouter account). Only text is sent to NVIDIA; in the free trial access, NVIDIA may use inputs to improve its models.</p>
 <p><strong>Note on DeepSeek:</strong> DeepSeek does not support image recognition — only text is ever transmitted to DeepSeek, never an image. For all other providers the image is transmitted.</p>
 <ul>
-<li><strong>Transmitted data:</strong> For formula recognition, the image you captured or selected (e.g. photo of a handwritten formula) together with a fixed, screen-specific text prompt. For the text features, the text you send yourself: the expression in the calculator display (“Explain input”), your question about a manual together with the text of that manual, your description for filling a table, or the recognized text of a scan. When you open the AI settings, the app requests the provider’s model list with your key; no content is transmitted in doing so.</li>
+<li><strong>Transmitted data:</strong> For formula recognition, the image you captured or selected (e.g. photo of a handwritten formula, a table or a document; when filling from a photo, only the section you chose) together with a fixed, screen-specific text prompt. For the text features, the text you send yourself: the expression in the calculator display (“Explain input”), your question about a manual together with the text of that manual, your description for filling a table, or the recognized text of a scan. When you open the AI settings, the app requests the provider’s model list with your key; no content is transmitted in doing so.</li>
 <li><strong>Purpose:</strong> Recognition of mathematical formulas from images and texts, explanation of expressions, answers to questions about the manuals, filling tables</li>
 <li><strong>Legal basis:</strong> Art. 6 (1) lit. a GDPR (consent through active configuration of an API key and deliberate use)</li>
 <li><strong>Note:</strong> According to their own terms, providers may use content for model improvement unless you have opted out in your respective provider account. Please check your settings with the provider.</li>
@@ -444,7 +482,7 @@ E-mail: app.67.app@gmail.com</p>
 <h2>7. Transmission to third countries</h2>
 <p>Some of the providers mentioned above are based outside the EU:</p>
 <ul>
-<li><strong>USA</strong> (Anthropic, OpenAI, Google): Transmission takes place on the basis of the <strong>EU-US Data Privacy Framework</strong>, insofar as the recipient is certified, or the <strong>EU standard contractual clauses</strong> (Art. 46 (2) lit. c GDPR).</li>
+<li><strong>USA</strong> (Anthropic, OpenAI, Google, Groq, OpenRouter, NVIDIA): Transmission takes place on the basis of the <strong>EU-US Data Privacy Framework</strong>, insofar as the recipient is certified, or the <strong>EU standard contractual clauses</strong> (Art. 46 (2) lit. c GDPR).</li>
 <li><strong>China</strong> (DeepSeek, Qwen / Alibaba Cloud): There is <strong>no adequacy decision</strong> by the EU Commission for China. Transmission only takes place if you actively select this provider and enter an API key; it is based on your <strong>explicit consent</strong> (Art. 49 (1) lit. a GDPR) and, where offered by the provider, on the EU standard contractual clauses. A level of data protection equivalent to that of the EU cannot be guaranteed in this case.</li>
 </ul>
 <p><strong>Mistral AI</strong> (France) processes within the EU; there is no transfer to a third country in this respect.</p>
